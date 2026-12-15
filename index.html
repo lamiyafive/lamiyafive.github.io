@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* 鈷藍＋蜜桃：白底、鈷藍主色、蜜桃點綴、深靛藍文字 */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121521);--ink:light-dark(#1b1f33,#eef0f7);--mute:light-dark(#5d6275,#a6abbd);--line:light-dark(#e6e8f0,#2a2f45);--sage:light-dark(#eef2fb,#1a1f33);--rose:light-dark(#2b4fb8,#7d9cff);--blue:light-dark(#ffb59a,#ffb59a);--soft:light-dark(#f5f7fc,#181c2b);--card:light-dark(#ffffff,#1f2438)}
+/* 墨綠＋奶油黃：像黑板配粉筆。米白底、墨綠主色、奶油黃與珊瑚點綴 */
+:root{color-scheme:light dark;--bg:light-dark(#fffdf6,#14201a);--ink:light-dark(#1f2a24,#eef3ee);--mute:light-dark(#5f6b64,#a5b2aa);--line:light-dark(#e8e4d6,#2b3a32);--sage:light-dark(#f7f0d6,#1c2a22);--rose:light-dark(#24533f,#8fc7a9);--blue:light-dark(#f2cf5b,#f2cf5b);--coral:#f08a6c;--deep:light-dark(#24533f,#183a2b);--soft:light-dark(#f6f3e8,#18251e);--card:light-dark(#ffffff,#1e2c25)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -19,6 +19,7 @@ h1,h2,h3{font-family:"LXGW WenKai TC","Noto Sans TC",serif;font-weight:700;line-
 h2{font-size:clamp(30px,4vw,40px)}
 a{color:inherit}
 a:focus-visible,button:focus-visible{outline:2px solid var(--rose);outline-offset:3px;border-radius:4px}
+.nav a:focus-visible,.hero a:focus-visible{outline-color:#f2cf5b}
 .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
 section{padding:96px 0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -27,12 +28,12 @@ section{padding:96px 0}
 <body>
 
 <style>
-.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--sage) 92%,transparent);backdrop-filter:blur(8px)}
+.nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fffdf6}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
 .nav b{font-family:"LXGW WenKai TC",serif;font-size:20px;font-weight:700}
 .nav nav{display:flex;gap:24px;font-size:15px}
-.nav nav a{text-decoration:none;color:var(--mute)}
-.nav nav a:hover{color:var(--ink)}
+.nav nav a{text-decoration:none;color:#fffdf6;opacity:.75}
+.nav nav a:hover{opacity:1}
 @media(max-width:640px){.nav nav a:not(.keep){display:none}}
 </style>
 <header class="nav">
@@ -48,29 +49,29 @@ section{padding:96px 0}
 </header>
 
 <style>
-.hero{background:var(--sage);padding:56px 0 104px}
+.hero{background:var(--deep);color:#fffdf6;padding:56px 0 104px}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:64px;align-items:center}
 .hero h1{font-size:clamp(38px,5.6vw,64px);line-height:1.15}
-.hero .nick{white-space:nowrap;font-size:.62em;margin-left:-.35em;color:var(--rose)}
+.hero .nick{white-space:nowrap;font-size:.62em;margin-left:-.35em;color:#f2cf5b}
 .hero .lead{font-size:17.5px;max-width:32em;margin:28px 0 0}
-.igbox{margin-top:32px;padding:22px 24px;background:var(--card);border-radius:20px;max-width:32em}
+.igbox{margin-top:32px;padding:22px 24px;background:#fffdf6;color:#1f2a24;border-radius:20px;max-width:32em}
 .igbox p{margin:0 0 14px;font-size:16px}
 .igbox p b{font-family:"LXGW WenKai TC",serif;font-size:19px}
-.ig{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px 0 14px;background:var(--ink);color:var(--bg);border-radius:999px;text-decoration:none;font-weight:500;font-size:15px}
+.ig{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px 0 14px;background:#24533f;color:#fffdf6;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px}
 .ig svg{width:20px;height:20px}
 .ig small{opacity:.7;font-weight:400}
-.tally{margin:26px 0 0;font-size:15px;color:var(--mute)}
-.tally strong{color:var(--ink);font-size:17px}
+.tally{margin:26px 0 0;font-size:15px;opacity:.8}
+.tally strong{color:#f2cf5b;font-size:17px}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid var(--ink);text-decoration:none;font-weight:500}
-.btn.solid{background:var(--rose);border-color:var(--rose);color:#fff}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid #fffdf6;text-decoration:none;font-weight:500}
+.btn.solid{background:#f2cf5b;border-color:#f2cf5b;color:#1f2a24}
 
 /* 大數字 5＋去背照 */
 .five{position:relative;width:min(460px,100%);aspect-ratio:1/1.08;margin:0 0 -104px auto;align-self:end;container-type:inline-size}
-.five .num{position:absolute;left:50%;top:-6%;transform:translateX(-50%);font-family:"DM Serif Display",Georgia,serif;font-size:118cqw;line-height:1;color:var(--rose);user-select:none;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.five .num{position:absolute;left:50%;top:-6%;transform:translateX(-50%);font-family:"DM Serif Display",Georgia,serif;font-size:118cqw;line-height:1;color:#f2cf5b;user-select:none;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
 .five .me{position:absolute;left:50%;bottom:0;width:70%;transform:translateX(-46%)}
 .five .me img,.five .me svg{display:block;width:100%;height:auto}
-.five .hi{position:absolute;right:2%;top:20%;width:27%;aspect-ratio:1;border-radius:50%;background:var(--blue);color:#5a2a1a;display:grid;place-items:center;text-align:center;font-family:"LXGW WenKai TC",serif;font-size:clamp(14px,4.6cqw,20px);line-height:1.3;transform:rotate(12deg)}
+.five .hi{position:absolute;right:2%;top:20%;width:27%;aspect-ratio:1;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;text-align:center;font-family:"LXGW WenKai TC",serif;font-size:clamp(14px,4.6cqw,20px);line-height:1.3;transform:rotate(12deg)}
 @keyframes rise{from{opacity:0;transform:translate(-50%,8%)}to{opacity:1;transform:translateX(-50%)}}
 @media(max-width:860px){.five{margin:0 auto -80px}.hero .wrap{grid-template-columns:1fr;gap:40px}.hero{padding-bottom:80px}}
 </style>
@@ -95,7 +96,7 @@ section{padding:96px 0}
     <div class="five" aria-hidden="true">
       <span class="num">5</span>
       <div class="me">
-        <svg viewBox="0 0 300 330" role="presentation"><path d="M150 40c38 0 66 30 66 70s-28 76-66 76-66-36-66-76 28-70 66-70z" fill="#ffd2c0"/><path d="M84 112c-6-52 26-86 70-86 46 0 76 34 68 90-10-26-30-40-56-44-30 6-56 18-82 40z" fill="#3a2f2b"/><path d="M30 330c0-80 54-122 120-122s120 42 120 122z" fill="#ffb59a"/><path d="M118 196h64l-8 26c-10 10-38 10-48 0z" fill="#ffd2c0"/></svg>
+        <svg viewBox="0 0 300 330" role="presentation"><path d="M150 40c38 0 66 30 66 70s-28 76-66 76-66-36-66-76 28-70 66-70z" fill="#ffd2c0"/><path d="M84 112c-6-52 26-86 70-86 46 0 76 34 68 90-10-26-30-40-56-44-30 6-56 18-82 40z" fill="#3a2f2b"/><path d="M30 330c0-80 54-122 120-122s120 42 120 122z" fill="#fffdf6"/><path d="M118 196h64l-8 26c-10 10-38 10-48 0z" fill="#ffd2c0"/></svg>
       </div>
       <span class="hi">嗨！<br>我是小五</span>
     </div>
@@ -128,7 +129,7 @@ section{padding:96px 0}
         <ul class="tools"><li>Gemini</li><li>Gemini Notebook</li><li>ChatGPT</li><li>Claude</li></ul>
       </div>
       <div class="titem">
-        <i style="background:#9db2ec"></i>
+        <i style="background:var(--coral)"></i>
         <h3>Google Workspace</h3>
         <p>分為初階與進階。初階打穩各項工具的基本操作，進階則把工具串連起來，讓派發作業、收繳、批改與行政文書更省力。涵蓋的工具：</p>
         <ul class="tools"><li>Google 文件</li><li>Google 簡報</li><li>Google 試算表</li><li>Google 表單</li><li>Google 雲端硬碟</li><li>Google Classroom</li><li>Google 日曆</li><li>Google Meet</li></ul>
