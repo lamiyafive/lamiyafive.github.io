@@ -9,8 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* 墨綠＋奶油黃：像黑板配粉筆。米白底、墨綠主色、奶油黃與珊瑚點綴 */
-:root{color-scheme:light dark;--bg:light-dark(#fffdf6,#14201a);--ink:light-dark(#1f2a24,#eef3ee);--mute:light-dark(#5f6b64,#a5b2aa);--line:light-dark(#e8e4d6,#2b3a32);--sage:light-dark(#f7f0d6,#1c2a22);--rose:light-dark(#24533f,#8fc7a9);--blue:light-dark(#f2cf5b,#f2cf5b);--coral:#f08a6c;--deep:light-dark(#24533f,#183a2b);--soft:light-dark(#f6f3e8,#18251e);--card:light-dark(#ffffff,#1e2c25)}
+/* 蜜桃＋暖橘：蜜桃色主視覺、暖橘重點、松石綠點綴、深可可色文字 */
+:root{color-scheme:light dark;--bg:light-dark(#fff7f3,#1f1613);--ink:light-dark(#3a2018,#f6ebe6);--mute:light-dark(#7a5a4e,#bba49a);--line:light-dark(#f1ddd4,#3a2b25);--sage:light-dark(#ffe6dc,#2a1d19);--rose:light-dark(#d9541f,#ff8a63);--blue:light-dark(#2f6f5e,#7cc2ae);--coral:#ff6b3d;--deep:light-dark(#ffc9b5,#3a2520);--soft:light-dark(#fff0ea,#261b17);--card:light-dark(#ffffff,#2c201c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -19,7 +19,7 @@ h1,h2,h3{font-family:"LXGW WenKai TC","Noto Sans TC",serif;font-weight:700;line-
 h2{font-size:clamp(30px,4vw,40px)}
 a{color:inherit}
 a:focus-visible,button:focus-visible{outline:2px solid var(--rose);outline-offset:3px;border-radius:4px}
-.nav a:focus-visible,.hero a:focus-visible{outline-color:#f2cf5b}
+.nav a:focus-visible,.hero a:focus-visible{outline-color:var(--ink)}
 .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
 section{padding:96px 0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -28,11 +28,11 @@ section{padding:96px 0}
 <body>
 
 <style>
-.nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fffdf6}
+.nav{position:sticky;top:0;z-index:5;background:var(--deep);color:var(--ink)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
 .nav b{font-family:"LXGW WenKai TC",serif;font-size:20px;font-weight:700}
 .nav nav{display:flex;gap:24px;font-size:15px}
-.nav nav a{text-decoration:none;color:#fffdf6;opacity:.75}
+.nav nav a{text-decoration:none;color:var(--ink);opacity:.7}
 .nav nav a:hover{opacity:1}
 @media(max-width:640px){.nav nav a:not(.keep){display:none}}
 </style>
@@ -49,29 +49,29 @@ section{padding:96px 0}
 </header>
 
 <style>
-.hero{background:var(--deep);color:#fffdf6;padding:56px 0 104px}
+.hero{background:var(--deep);color:var(--ink);padding:56px 0 104px}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:64px;align-items:center}
 .hero h1{font-size:clamp(38px,5.6vw,64px);line-height:1.15}
-.hero .nick{white-space:nowrap;font-size:.62em;margin-left:-.35em;color:#f2cf5b}
+.hero .nick{white-space:nowrap;font-size:.62em;margin-left:-.35em;color:var(--rose)}
 .hero .lead{font-size:17.5px;max-width:32em;margin:28px 0 0}
-.igbox{margin-top:32px;padding:22px 24px;background:#fffdf6;color:#1f2a24;border-radius:20px;max-width:32em}
-.igbox p{margin:0 0 14px;font-size:16px}
+.igbox{margin-top:28px;padding:18px 22px;background:var(--card);color:var(--ink);border-radius:20px;max-width:32em}
+.igbox p{margin:0 0 12px;font-size:15px}
 .igbox p b{font-family:"LXGW WenKai TC",serif;font-size:19px}
-.ig{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px 0 14px;background:#24533f;color:#fffdf6;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px}
+.ig{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px 0 14px;background:var(--ink);color:var(--bg);border-radius:999px;text-decoration:none;font-weight:500;font-size:15px}
 .ig svg{width:20px;height:20px}
 .ig small{opacity:.7;font-weight:400}
 .tally{margin:26px 0 0;font-size:15px;opacity:.8}
-.tally strong{color:#f2cf5b;font-size:17px}
+.tally strong{color:var(--rose);font-size:17px}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid #fffdf6;text-decoration:none;font-weight:500}
-.btn.solid{background:#f2cf5b;border-color:#f2cf5b;color:#1f2a24}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid var(--ink);text-decoration:none;font-weight:500}
+.btn.solid{background:#ff6b3d;border-color:#ff6b3d;color:#3a2018}
 
 /* 大數字 5＋去背照 */
 .five{position:relative;width:min(460px,100%);aspect-ratio:1/1.08;margin:0 0 -104px auto;align-self:end;container-type:inline-size}
-.five .num{position:absolute;left:50%;top:-6%;transform:translateX(-50%);font-family:"DM Serif Display",Georgia,serif;font-size:118cqw;line-height:1;color:#f2cf5b;user-select:none;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.five .num{position:absolute;left:50%;top:-6%;transform:translateX(-50%);font-family:"DM Serif Display",Georgia,serif;font-size:118cqw;line-height:1;color:#ff6b3d;user-select:none;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
 .five .me{position:absolute;left:50%;bottom:0;width:70%;transform:translateX(-46%)}
 .five .me img,.five .me svg{display:block;width:100%;height:auto}
-.five .hi{position:absolute;right:2%;top:20%;width:27%;aspect-ratio:1;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;text-align:center;font-family:"LXGW WenKai TC",serif;font-size:clamp(14px,4.6cqw,20px);line-height:1.3;transform:rotate(12deg)}
+.five .hi{position:absolute;right:2%;top:20%;width:27%;aspect-ratio:1;border-radius:50%;background:#2f6f5e;color:#fff;display:grid;place-items:center;text-align:center;font-family:"LXGW WenKai TC",serif;font-size:clamp(14px,4.6cqw,20px);line-height:1.3;transform:rotate(12deg)}
 @keyframes rise{from{opacity:0;transform:translate(-50%,8%)}to{opacity:1;transform:translateX(-50%)}}
 @media(max-width:860px){.five{margin:0 auto -80px}.hero .wrap{grid-template-columns:1fr;gap:40px}.hero{padding-bottom:80px}}
 </style>
@@ -79,9 +79,9 @@ section{padding:96px 0}
   <div class="wrap">
     <div>
       <h1>嗨，我是連芸珮<span class="nick">（小五）</span></h1>
-      <p class="lead">現在是謙懿科技的專案經理，也是講師。一年到頭在各縣市的學校之間跑，陪老師們把 AI 和數位工具帶回自己的課堂。每場研習最開心的時刻，是聽到老師說：「這個我明天就可以用。」</p>
+      <p class="lead">謙懿科技專案經理與講師，陪各縣市的老師把 AI 和數位工具帶進課堂。</p>
       <div class="igbox">
-        <p>在 IG 上，我是<b>為你打包教育大小事的小五</b>。好用的工具、課堂點子、教育圈的新鮮事，我都會整理成一則一則好消化的小重點。</p>
+        <p>IG 上的<b>為你打包教育大小事的小五</b></p>
         <a class="ig" href="https://www.instagram.com/five_things_about_teacher/" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
           <span>@five_things_about_teacher <small>3.1 萬人追蹤</small></span>
@@ -96,7 +96,7 @@ section{padding:96px 0}
     <div class="five" aria-hidden="true">
       <span class="num">5</span>
       <div class="me">
-        <svg viewBox="0 0 300 330" role="presentation"><path d="M150 40c38 0 66 30 66 70s-28 76-66 76-66-36-66-76 28-70 66-70z" fill="#ffd2c0"/><path d="M84 112c-6-52 26-86 70-86 46 0 76 34 68 90-10-26-30-40-56-44-30 6-56 18-82 40z" fill="#3a2f2b"/><path d="M30 330c0-80 54-122 120-122s120 42 120 122z" fill="#fffdf6"/><path d="M118 196h64l-8 26c-10 10-38 10-48 0z" fill="#ffd2c0"/></svg>
+        <svg viewBox="0 0 300 330" role="presentation"><path d="M150 40c38 0 66 30 66 70s-28 76-66 76-66-36-66-76 28-70 66-70z" fill="#ffd2c0"/><path d="M84 112c-6-52 26-86 70-86 46 0 76 34 68 90-10-26-30-40-56-44-30 6-56 18-82 40z" fill="#3a2f2b"/><path d="M30 330c0-80 54-122 120-122s120 42 120 122z" fill="#2f6f5e"/><path d="M118 196h64l-8 26c-10 10-38 10-48 0z" fill="#ffd2c0"/></svg>
       </div>
       <span class="hi">嗨！<br>我是小五</span>
     </div>
@@ -110,7 +110,7 @@ section{padding:96px 0}
 .titem{background:var(--card);border-radius:22px;padding:30px 28px 32px}
 .titem i{display:block;width:44px;height:6px;border-radius:3px;margin-bottom:22px}
 .titem h3{font-size:25px}
-.titem p{margin:12px 0 20px;color:var(--mute);font-size:15.5px}
+.titem p{margin:10px 0 18px;color:var(--mute);font-size:15px;line-height:1.65}
 .tools{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
 .tools li{font-size:14px;padding:4px 13px;border-radius:999px;background:var(--soft)}
 @media(max-width:900px){.tlist{grid-template-columns:1fr}}
@@ -119,25 +119,25 @@ section{padding:96px 0}
   <div class="wrap">
     <div class="head">
       <h2>可授課研習主題</h2>
-      <p>時數與內容皆可依學校需求、設備，以及老師對工具的熟悉程度調整。</p>
+      <p>時數與內容可依學校需求、設備與老師熟悉度調整。</p>
     </div>
     <div class="tlist">
       <div class="titem">
         <i style="background:var(--blue)"></i>
         <h3>AI 融入教學與備課</h3>
-        <p>可依學校使用的工具安排課程，帶老師用 AI 整理教材、設計學習單、查找資料、製作互動網頁，並以老師自己的課本與教案實作。可帶領的工具：</p>
+        <p>用 AI 備課、出題、做教材，直接拿老師自己的課本實作。</p>
         <ul class="tools"><li>Gemini</li><li>Gemini Notebook</li><li>ChatGPT</li><li>Claude</li></ul>
       </div>
       <div class="titem">
-        <i style="background:var(--coral)"></i>
+        <i style="background:#ffc9b5"></i>
         <h3>Google Workspace</h3>
-        <p>分為初階與進階。初階打穩各項工具的基本操作，進階則把工具串連起來，讓派發作業、收繳、批改與行政文書更省力。涵蓋的工具：</p>
+        <p>初階打穩基本功，進階把工具串起來，省下批改與行政時間。</p>
         <ul class="tools"><li>Google 文件</li><li>Google 簡報</li><li>Google 試算表</li><li>Google 表單</li><li>Google 雲端硬碟</li><li>Google Classroom</li><li>Google 日曆</li><li>Google Meet</li></ul>
       </div>
       <div class="titem">
         <i style="background:var(--rose)"></i>
         <h3>互動教學平台</h3>
-        <p>帶老師從零開始：先認識各平台的特色，再挑一個最適合自己班級的平台，一步步完成第一份互動教材，研習結束就能直接用在課堂上。可帶領的平台：</p>
+        <p>從零開始，挑一個適合班級的平台，研習當天就做出第一份教材。</p>
         <ul class="tools"><li>Kahoot!</li><li>Wayground</li><li>Wordwall</li><li>Padlet</li><li>PaGamO</li></ul>
       </div>
     </div>
@@ -161,6 +161,8 @@ section{padding:96px 0}
 .row .u{font-size:15px;color:var(--mute)}
 .row .n{text-align:end;font-size:15px;color:var(--mute)}
 .row .n b{color:var(--rose);font-size:19px;font-weight:700}
+.more{display:block;margin:18px auto 0;font:inherit;font-size:15px;min-height:44px;padding:0 22px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.more[hidden]{display:none}
 @media(max-width:760px){
  .rows{padding:4px 18px}
  .row{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}
@@ -172,10 +174,11 @@ section{padding:96px 0}
 <section class="record" id="record">
   <div class="wrap">
     <h2>2026 我的研習</h2>
-    <p class="sub">依主題篩選，看看我今年在各縣市帶過的研習。</p>
+    <p class="sub">依主題篩選，學校只列縣市與學制。</p>
     <div class="filters" role="group" aria-label="依主題篩選" id="filters"></div>
     <p class="count" id="count"></p>
     <div class="rows" id="rows"></div>
+    <button type="button" class="more" id="more"></button>
   </div>
 </section>
 
@@ -200,8 +203,8 @@ section{padding:96px 0}
     <h2>經歷</h2>
     <div class="grid">
       <ol class="tl" reversed>
-        <li><div class="y">2025 – 現在</div><h3>謙懿科技</h3><p class="r">專案經理與講師</p><p>Google for Education 合作夥伴。負責 Google 產品線的專案，也到各縣市學校帶 AI 與 Google Workspace 研習，陪學校一起推動數位教學。</p></li>
-        <li><div class="y">2022 – 2025</div><h3>PaGamO</h3><p class="r">教學設計師 → 資深教學設計師 → 講師發展經理</p><p>主講超過 40 場教師培訓與講師增能課程，參與開發的科學啟蒙產品獲 2024 教育科技展 EdTech Award 互動體驗獎，也從零規劃了「教師專業認證系統」。</p></li>
+        <li><div class="y">2025 – 現在</div><h3>謙懿科技</h3><p class="r">專案經理與講師</p><p>負責 Google 教育產品專案，並到各縣市帶 AI 與 Google Workspace 研習。</p></li>
+        <li><div class="y">2022 – 2025</div><h3>PaGamO</h3><p class="r">教學設計師 → 資深教學設計師 → 講師發展經理</p><p>主講 40 場以上教師培訓；參與產品獲 2024 EdTech Award 互動體驗獎。</p></li>
       </ol>
       <div class="side">
         <div>
@@ -245,7 +248,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:22px}
     <div class="cwrap">
       <div>
         <h2>聯繫我</h2>
-        <p class="intro">學校研習、系列課程或教師增能工作坊，都歡迎來信。</p>
+        <p class="intro">學校研習、系列課程、教師增能工作坊，都歡迎來信。</p>
         <div class="mailbig">
           <a href="mailto:lamiyalien@teachersay.com">lamiyalien@teachersay.com</a>
           <button class="copy" data-mail="lamiyalien@teachersay.com">複製 Email</button>
@@ -260,7 +263,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:22px}
           <li>想學的主題或工具</li>
           <li>現場設備（電腦教室、平板、Chromebook）</li>
         </ul>
-        <p>資訊越完整，我越能幫你把內容調整到剛好。</p>
+        
       </div>
     </div>
   </div>
@@ -316,14 +319,19 @@ const done = data.filter(r => (r.e || r.s) < today).sort((a,b) => b.s.localeComp
 const total = done.reduce((n,r) => n + r.n, 0);
 document.getElementById("tally").innerHTML = `2026 年至今帶過 <strong>${total} 場</strong>教師研習`;
 
-let cur = "all";
+let cur = "all", all = false;
+const LIMIT = 6;
+const more = document.getElementById("more");
 const fbox = document.getElementById("filters");
 fbox.innerHTML = groups.map(([k,l]) => `<button type="button" data-k="${k}" aria-pressed="${k===cur}">${l}</button>`).join("");
 const draw = () => {
   const list = cur === "all" ? done : done.filter(r => r.g.includes(cur));
   const n = list.reduce((a,r) => a + r.n, 0);
   document.getElementById("count").textContent = `共 ${list.length} 個主題、${n} 場`;
-  document.getElementById("rows").innerHTML = list.map(r => `
+  const shown = all ? list : list.slice(0, LIMIT);
+  more.hidden = list.length <= LIMIT;
+  more.textContent = all ? "收合" : `顯示全部 ${list.length} 個主題`;
+  document.getElementById("rows").innerHTML = shown.map(r => `
     <div class="row">
       <span class="d">${esc(range(r))}</span>
       <div><div class="t">${esc(r.t)}</div><div class="tags">${r.tags.map(x => `<span>${esc(x)}</span>`).join("")}</div></div>
@@ -333,10 +341,11 @@ const draw = () => {
 };
 fbox.addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
-  cur = b.dataset.k;
+  cur = b.dataset.k; all = false;
   fbox.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
   draw();
 });
+more.addEventListener("click", () => { all = !all; draw(); });
 draw();
 
 document.querySelectorAll(".copy").forEach(b => b.addEventListener("click", async () => {
