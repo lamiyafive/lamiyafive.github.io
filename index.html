@@ -7,10 +7,10 @@
 <meta name="claude:search" content="教育科技講師連芸珮（IG 小五）的個人作品集網站。介紹她可以帶的研習主題、講過的教師研習、經歷與學歷，並提供邀約聯絡方式。莫蘭迪配色的北歐風版面，開頭有一張講師識別證插圖，類似個人履歷網站或講師簡介頁。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* 莫蘭迪北歐・乾燥玫瑰：玫瑰灰底、乾燥玫瑰、鼠尾草綠，大量留白 */
-:root{color-scheme:light dark;--bg:light-dark(#fbf8f7,#221d1c);--ink:light-dark(#4a3e3c,#efe6e3);--mute:light-dark(#8a7d7a,#ab9f9b);--line:light-dark(#eadfdb,#3a3230);--sage:light-dark(#ebddd9,#33292a);--rose:light-dark(#b07d74,#cc9d94);--blue:light-dark(#9aa59a,#a9b3a9);--soft:light-dark(#f4ecea,#2a2423);--card:light-dark(#ffffff,#2f2827)}
+/* 鈷藍＋蜜桃：白底、鈷藍主色、蜜桃點綴、深靛藍文字 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121521);--ink:light-dark(#1b1f33,#eef0f7);--mute:light-dark(#5d6275,#a6abbd);--line:light-dark(#e6e8f0,#2a2f45);--sage:light-dark(#eef2fb,#1a1f33);--rose:light-dark(#2b4fb8,#7d9cff);--blue:light-dark(#ffb59a,#ffb59a);--soft:light-dark(#f5f7fc,#181c2b);--card:light-dark(#ffffff,#1f2438)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -65,16 +65,14 @@ section{padding:96px 0}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid var(--ink);text-decoration:none;font-weight:500}
 .btn.solid{background:var(--rose);border-color:var(--rose);color:#fff}
 
-/* 工具便利貼 */
-.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 16px;max-width:430px;margin-left:auto;padding:10px 0}
-.note{position:relative;aspect-ratio:1/1;padding:26px 12px 14px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#4a3e3c;font-family:"LXGW WenKai TC",serif;font-size:clamp(16px,1.9vw,20px);line-height:1.25;box-shadow:0 10px 18px -14px rgba(74,62,60,.55);transform:rotate(var(--r));animation:drop .5s ease-out both;animation-delay:var(--d)}
-.note::before{content:"";position:absolute;top:-7px;left:50%;width:46px;height:15px;transform:translateX(-50%) rotate(-3deg);background:rgba(255,255,255,.55);border:1px solid rgba(74,62,60,.08)}
-.note small{display:block;font-family:"Noto Sans TC",sans-serif;font-size:11.5px;color:#8a7d7a;margin-top:6px}
-.note.big{grid-column:span 2;aspect-ratio:auto;font-size:clamp(20px,2.4vw,26px);align-items:flex-start;text-align:left;padding:26px 20px 16px}
-.n1{background:#f3e3d3}.n2{background:#e3e8e0}.n3{background:#faf3f0}.n4{background:#ece6dc}.n5{background:#dfe3e6}.n6{background:#f1e6e0}
-@keyframes drop{from{opacity:0;transform:translateY(-14px) rotate(0deg)}to{opacity:1;transform:rotate(var(--r))}}
-@media(max-width:860px){.board{margin:0 auto;max-width:400px}}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:48px}.hero{padding-bottom:80px}}
+/* 大數字 5＋去背照 */
+.five{position:relative;width:min(460px,100%);aspect-ratio:1/1.08;margin:0 0 -104px auto;align-self:end;container-type:inline-size}
+.five .num{position:absolute;left:50%;top:-6%;transform:translateX(-50%);font-family:"DM Serif Display",Georgia,serif;font-size:118cqw;line-height:1;color:var(--rose);user-select:none;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.five .me{position:absolute;left:50%;bottom:0;width:70%;transform:translateX(-46%)}
+.five .me img,.five .me svg{display:block;width:100%;height:auto}
+.five .hi{position:absolute;right:2%;top:20%;width:27%;aspect-ratio:1;border-radius:50%;background:var(--blue);color:#5a2a1a;display:grid;place-items:center;text-align:center;font-family:"LXGW WenKai TC",serif;font-size:clamp(14px,4.6cqw,20px);line-height:1.3;transform:rotate(12deg)}
+@keyframes rise{from{opacity:0;transform:translate(-50%,8%)}to{opacity:1;transform:translateX(-50%)}}
+@media(max-width:860px){.five{margin:0 auto -80px}.hero .wrap{grid-template-columns:1fr;gap:40px}.hero{padding-bottom:80px}}
 </style>
 <section class="hero">
   <div class="wrap">
@@ -94,18 +92,12 @@ section{padding:96px 0}
         <a class="btn" href="#record">看 2026 我的研習</a>
       </div>
     </div>
-    <div class="board" aria-label="常用的教學工具">
-      <div class="note big n3" style="--r:-2deg;--d:.05s">小五的工具箱<small>研習裡最常帶老師用的工具</small></div>
-      <div class="note n2" style="--r:4deg;--d:.12s">Gemini</div>
-      <div class="note n1" style="--r:-3deg;--d:.19s">Gemini<br>Notebook</div>
-      <div class="note n5" style="--r:2deg;--d:.26s">ChatGPT</div>
-      <div class="note n4" style="--r:-4deg;--d:.33s">Claude</div>
-      <div class="note n6" style="--r:3deg;--d:.40s">Google<br>Classroom</div>
-      <div class="note n2" style="--r:-2deg;--d:.47s">Google<br>表單</div>
-      <div class="note n3" style="--r:5deg;--d:.54s">Kahoot!</div>
-      <div class="note n1" style="--r:-3deg;--d:.61s">Padlet</div>
-      <div class="note n5" style="--r:2deg;--d:.68s">Wordwall</div>
-      <div class="note n6" style="--r:-3deg;--d:.75s">Wayground</div>
+    <div class="five" aria-hidden="true">
+      <span class="num">5</span>
+      <div class="me">
+        <svg viewBox="0 0 300 330" role="presentation"><path d="M150 40c38 0 66 30 66 70s-28 76-66 76-66-36-66-76 28-70 66-70z" fill="#ffd2c0"/><path d="M84 112c-6-52 26-86 70-86 46 0 76 34 68 90-10-26-30-40-56-44-30 6-56 18-82 40z" fill="#3a2f2b"/><path d="M30 330c0-80 54-122 120-122s120 42 120 122z" fill="#ffb59a"/><path d="M118 196h64l-8 26c-10 10-38 10-48 0z" fill="#ffd2c0"/></svg>
+      </div>
+      <span class="hi">嗨！<br>我是小五</span>
     </div>
   </div>
 </section>
@@ -136,7 +128,7 @@ section{padding:96px 0}
         <ul class="tools"><li>Gemini</li><li>Gemini Notebook</li><li>ChatGPT</li><li>Claude</li></ul>
       </div>
       <div class="titem">
-        <i style="background:#c9b2a6"></i>
+        <i style="background:#9db2ec"></i>
         <h3>Google Workspace</h3>
         <p>分為初階與進階。初階打穩各項工具的基本操作，進階則把工具串連起來，讓派發作業、收繳、批改與行政文書更省力。涵蓋的工具：</p>
         <ul class="tools"><li>Google 文件</li><li>Google 簡報</li><li>Google 試算表</li><li>Google 表單</li><li>Google 雲端硬碟</li><li>Google Classroom</li><li>Google 日曆</li><li>Google Meet</li></ul>
