@@ -23,6 +23,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--rose);outline-offse
 .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
 section{padding:96px 0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.ico{display:block;height:58px;width:auto;margin:-4px 0 14px}
+.hd{display:inline-block;height:1.1em;width:auto;vertical-align:-.12em;margin-left:.3em}
+.deco{position:absolute;pointer-events:none;width:auto}
 </style>
 </head>
 <body>
@@ -98,6 +101,7 @@ section{padding:96px 0}
       </div>
     </div>
     <div class="snap" aria-label="小五常帶的研習主題">
+      <img class="deco" src="img/mug.png" alt="" aria-hidden="true" style="right:-2%;bottom:-4%;height:20cqw;z-index:3">
       <figure class="pola">
         <div class="pic"><img src="me.jpg" alt="連芸珮（小五）在研習活動現場比 YA 微笑" width="480" height="600"></div>
         <figcaption>嗨，我是小五！</figcaption>
@@ -131,19 +135,19 @@ section{padding:96px 0}
     </div>
     <div class="tlist">
       <div class="titem">
-        <i style="background:var(--blue)"></i>
+        <img class="ico" src="img/bulb.png" alt="" aria-hidden="true">
         <h3>AI 融入教學與備課</h3>
         <p>可依學校使用的工具安排課程，帶老師用 AI 整理教材、設計學習單、查找資料、製作互動網頁，並以老師自己的課本與教案實作。可帶領的工具：</p>
         <ul class="tools"><li>Gemini</li><li>Gemini Notebook</li><li>ChatGPT</li><li>Claude</li></ul>
       </div>
       <div class="titem">
-        <i style="background:#e3c6bf"></i>
+        <img class="ico" src="img/laptop.png" alt="" aria-hidden="true">
         <h3>Google Workspace</h3>
         <p>分為初階與進階。初階打穩各項工具的基本操作，進階則把工具串連起來，讓派發作業、收繳、批改與行政文書更省力。涵蓋的工具：</p>
         <ul class="tools"><li>Google 文件</li><li>Google 簡報</li><li>Google 試算表</li><li>Google 表單</li><li>Google 雲端硬碟</li><li>Google Classroom</li><li>Google 日曆</li><li>Google Meet</li></ul>
       </div>
       <div class="titem">
-        <i style="background:var(--rose)"></i>
+        <img class="ico" src="img/star.png" alt="" aria-hidden="true">
         <h3>互動教學平台</h3>
         <p>帶老師從零開始：先認識各平台的特色，再挑一個最適合自己班級的平台，一步步完成第一份互動教材，研習結束就能直接用在課堂上。可帶領的平台：</p>
         <ul class="tools"><li>Kahoot!</li><li>Wayground</li><li>Wordwall</li><li>Padlet</li><li>PaGamO</li></ul>
@@ -181,7 +185,7 @@ section{padding:96px 0}
 </style>
 <section class="record" id="record">
   <div class="wrap">
-    <h2>2026 我的研習</h2>
+    <h2>2026 我的研習<img class="hd" src="img/pencil.png" alt="" aria-hidden="true"></h2>
     <p class="sub">依主題篩選，看看我今年在各縣市帶過的研習。</p>
     <div class="filters" role="group" aria-label="依主題篩選" id="filters"></div>
     <p class="count" id="count"></p>
@@ -255,7 +259,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:22px}
   <div class="wrap">
     <div class="cwrap">
       <div>
-        <h2>聯繫我</h2>
+        <h2>聯繫我<img class="hd" src="img/plane.png" alt="" aria-hidden="true"></h2>
         <p class="intro">學校研習、系列課程、教師增能工作坊，都歡迎來信。</p>
         <div class="mailbig">
           <a href="mailto:lamiyalien@teachersay.com">lamiyalien@teachersay.com</a>
